@@ -1,0 +1,7 @@
+django
+djangorestframework
+django-cors-headers
+django-environ
+whitenoise
+gunicorn
+
