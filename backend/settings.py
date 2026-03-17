@@ -136,7 +136,7 @@ CORS_ALLOW_HEADERS = [
     "x-requester-id",
 ]
 
-APPEND_SLASH = False
+APPEND_SLASH = True
 
 # Static files
 STATIC_ROOT = BASE_DIR / "staticfiles"
